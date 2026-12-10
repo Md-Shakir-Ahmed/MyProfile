@@ -1,61 +1,75 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
+<h1 align="center">Hi, I'm Md Shakir Ahmed Shuvo 👋</h1>
+<h3 align="center">Backend Software Engineer | PHP • Laravel • REST APIs • Keycloak</h3>
 
 <p align="center">
-<a href="https://travis-ci.org/laravel/framework"><img src="https://travis-ci.org/laravel/framework.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/d/total.svg" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/v/stable.svg" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://poser.pugx.org/laravel/framework/license.svg" alt="License"></a>
+  Building production-focused backend systems and expanding into Python, FastAPI, and AI/ML.
 </p>
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 👨‍💻 About Me
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- 💼 Backend-focused Software Engineer with hands-on experience in **PHP & Laravel**
+- 🏫 Worked on **EasyMate**, a university CRM system
+- 🔐 Worked on **IdentiCore**, a centralized authentication system using **Keycloak**
+- ⚙️ Experienced with backend APIs, authentication, authorization, database-driven applications, and production-oriented development
+- 🐍 Currently growing in **Python & FastAPI**
+- 🤖 Exploring **AI/ML** through practical projects and structured learning
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🛠️ Tech Stack
 
-## Learning Laravel
+**Backend**
+- PHP
+- Laravel
+- REST APIs
+- Python
+- FastAPI
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+**Authentication & Security**
+- Keycloak
+- Centralized Authentication
+- Role & Permission Management
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 1500 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**Database & Tools**
+- MySQL
+- Git
+- GitHub
+- Postman
 
-## Laravel Sponsors
+**Currently Exploring**
+- Machine Learning
+- AI Engineering
+- Production-ready Python backend systems
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+## 🚀 Featured Work
 
-### Premium Partners
+### 🔐 IdentiCore
+Centralized authentication and identity management system designed to provide secure access across university applications using Keycloak.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[OP.GG](https://op.gg)**
+### 🎓 EasyMate
+University CRM system where I contributed to backend development and application functionality using Laravel.
 
-## Contributing
+### 🏠 Real Estate Price Prediction
+Machine learning project focused on predicting property prices using data preprocessing, feature engineering, and regression techniques.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### ⚡ FastAPI
+Building and experimenting with structured Python APIs using FastAPI as part of my transition into Python-based backend and AI/ML systems.
 
-## Code of Conduct
+## 🎯 Current Focus
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- Writing cleaner, scalable backend code
+- Improving API architecture and authentication design
+- Strengthening Python and FastAPI
+- Building practical AI/ML projects
+- Growing toward AI/ML Engineering while leveraging my backend engineering background
 
-## Security Vulnerabilities
+## 📫 Connect With Me
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- GitHub: [Md-Shakir-Ahmed](https://github.com/Md-Shakir-Ahmed)
+- Email: [shuvocsevu231@gmail.com](mailto:shuvocsevu231@gmail.com)
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<p align="center">
+  <b>Backend Engineering • Authentication • APIs • Python • AI/ML</b>
+</p>
